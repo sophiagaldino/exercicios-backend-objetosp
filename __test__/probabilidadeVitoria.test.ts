@@ -34,7 +34,7 @@ describe("Questão - Probabilidade de Vitória", () => {
   it("teste 5", () => {
     const x1 = { nome: "Time A", probabilidades: [0, 0, 0] };
     const y = solucao(x1);
-    const corresponde = comparar(y, probabilidadeVitoriaOutput.output4);
+    const corresponde = comparar(y, probabilidadeVitoriaOutput.output5);
     expect(corresponde).toBeTruthy();
   });
 });
