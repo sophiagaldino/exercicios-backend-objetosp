@@ -21,6 +21,7 @@ export const probabilidadeVitoriaOutput = {
   output2: "$2a$12$waHuYp3BQETpihvDftamT.XGk893W5iXsO.i3x3x/.2OXtMWxoZPu",
   output3: "$2a$12$zbeUDpXmNxKLOpNXBVIr2.QwYHdKHIBXgd1QD1ekgSs853yXOPxqy",
   output4: "$2a$12$kvwgOv6tWdnA7w822OsIpetJTl6WMIP0dhuo5zZ2ZeW2qB..rdcoG",
+  output5: "$2a$04$AanjIRJGrpkuIon7henwtef6VAuTZOYxMHKoVtyXwnfy9R540t0Ki",
 };
 
 export const menorPrecoOutput = {
